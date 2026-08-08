@@ -157,6 +157,16 @@ export default function Footer({ onNavigate }: FooterProps) {
           <p>
             © {new Date().getFullYear()} Saxons Veterinary Clinic &amp; Pet
             Stores. All rights reserved.
+            <br />
+            Website Developed By{""}
+            <a
+            href="https://wa.me/2348139537470"
+            target="-blank"
+            rel="noopener noreferrer"
+            className="hover:underline"
+            >
+              Faith Chibuogwu
+            </a>
           </p>
           <p>
             Veterinary Clinic in Lagos · Egbeda · Nigeria
