@@ -156,12 +156,12 @@ export default function Footer({ onNavigate }: FooterProps) {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-6 py-5 text-xs text-white/50 sm:flex-row">
           <p>
             © {new Date().getFullYear()} Saxons Veterinary Clinic &amp; Pet
-            Stores. All rights reserved. Website Developed By{""}
+            Stores. All rights reserved. Website Developed By {""}
             <a
             href="https://wa.me/2348139537470"
             target="-blank"
             rel="noopener noreferrer"
-            className="hover:underline"
+            className="text-red-400 font-semibold hover:text-white hover:underline transition-colors"
             >
               Faith Chibuogwu
             </a>
